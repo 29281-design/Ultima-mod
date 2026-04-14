@@ -1,0 +1,94 @@
+main{
+  width: 100%;
+  height: 100vh;
+  background: #c13e3e;
+}
+
+.imagem{
+  background: url('./assets/imagem-fort-3.webp');
+  background-size: cover;
+  background-position-x:88%;
+  width: 50%;
+  height: 100vh;
+  float: left;
+}
+.login{
+  width: 50%;
+  height: 100vh;
+  background-color: #1f1c1c;
+  float: right;
+}
+#logo{
+  width: 40%;
+  height: 25vh;
+  margin-top: 10%;
+  margin-left: 30%;
+}
+#fazer-login{
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.7em;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+  float: left;
+  margin-top: -2%;
+  margin-left: 36%;
+}
+#button-loguin{
+  width: 40%;
+  height: 6vh;
+  align-items: center;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-top: 10%;
+  margin-left: 30%;
+  border-radius: 20px;
+  outline: none;
+  border: none;
+  text-align: left;
+  text-indent: 10px;
+}
+#button-senha{
+  width: 40%;
+  height: 6vh;
+  align-items: center;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-top: 5%;
+  margin-left: 30%;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  text-align: left;
+  text-indent: 10px;
+}
+button{
+  width: 40%;
+  height: 6vh;
+  cursor: pointer;
+  border-radius: 20px;
+  border: none;
+  background-color: #2772e4;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  font-size: 1.1em;
+  font-weight: bold;
+  color: #ffffff;
+  margin-top: 6%;
+  margin-left: 30%;
+  transition: all 0.15s ease; 
+}
+button:hover {
+  background-color: #17448b;
+}
+button:active {
+  transform: scale(0.95) translateY(4px);
+}
+a{
+  color: rgb(42, 42, 170);
+  text-decoration: none; 
+  text-align: center;
+  
+}
+a:hover {
+  color: #3a3838;
+  text-decoration: underline;
+}
